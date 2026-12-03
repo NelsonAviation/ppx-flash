@@ -1,0 +1,26 @@
+[
+  {
+    "file": "NA-LED-0026.bims",
+    "source_repository": "NelsonAviation/NelsonRoute",
+    "source_path": "out/db_catalog/boards/NA-LED-0026/bims/NA-LED-0026.bims",
+    "board_revision": "B",
+    "board_uuid": "46b583bf-64fd-5042-be78-35d8e4a0843a",
+    "sha256": "cfd21b2ff31e22b7d175606851ce372ccfe035960e44abe9928bc7565816e354",
+    "bytes": 2061,
+    "crc32_valid": true,
+    "combined_male_female": true,
+    "programming_selection": "out/db_catalog/boards/NA-LED-0026/bims/programming_selection.json"
+  },
+  {
+    "file": "NA-LED-0034.bims",
+    "source_repository": "NelsonAviation/NelsonRoute",
+    "source_path": "out/db_catalog/boards/NA-LED-0034/bims/NA-LED-0034.bims",
+    "board_revision": "B",
+    "board_uuid": "6f653750-fd8f-5c81-b9d2-dfcc5c2b0192",
+    "sha256": "8597281ec3bc73733b5fb0aa296c686678f900e7eb1043bdfd11f017ca0bccb1",
+    "bytes": 1527,
+    "crc32_valid": true,
+    "combined_male_female": true,
+    "programming_selection": "out/db_catalog/boards/NA-LED-0034/bims/programming_selection.json"
+  }
+]

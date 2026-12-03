@@ -1,5 +1,15 @@
 [
   {
+    "name": "SpaceX 37-pin — NA-LED-0026 Rev B (15-35)",
+    "subtitle": "Male/Female · 37 contacts + 2 status LEDs · 2061 bytes · AT24C64",
+    "path": "bims/NA-LED-0026.bims?v=cfd21b2ff31e"
+  },
+  {
+    "name": "SpaceX 26-pin — NA-LED-0034 Rev B (17-26)",
+    "subtitle": "Male/Female · 26 contacts + 2 status LEDs · 1527 bytes · AT24C64",
+    "path": "bims/NA-LED-0034.bims?v=8597281ec3bc"
+  },
+  {
     "name": "DB78 78P Multifunction (V1)",
     "subtitle": "Male/Female full-chain map · 2288 bytes",
     "path": "bims/pcb_dsub_78p_multifunction.bims"
